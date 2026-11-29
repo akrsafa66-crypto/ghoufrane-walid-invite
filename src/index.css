@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #F5EFE6;
+    --bg-ivory: #FBF7F1;
+    --burgundy-deep: #5C1A28;
+    --burgundy-rich: #6E1E2F;
+    --gold-warm: #C5A46D;
+    --gold-light: #DFC79A;
+    --ink-dark: #3B151D;
+    --ink-muted: #6D4B52;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-cream);
+    color: var(--ink-dark);
+    font-family: "Amiri", Georgia, serif;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background-color: var(--bg-cream);
+    background-image:
+      radial-gradient(circle at 18% 12%, rgba(197, 164, 109, 0.08) 0%, transparent 45%),
+      radial-gradient(circle at 84% 40%, rgba(110, 30, 47, 0.04) 0%, transparent 50%),
+      radial-gradient(circle at 22% 78%, rgba(197, 164, 109, 0.07) 0%, transparent 45%);
+  }
+}
+
+.font-arabic-calligraphy {
+  font-family: "Aref Ruqaa", "Amiri", serif;
+}
+
+.font-arabic-serif {
+  font-family: "Amiri", Georgia, serif;
+}
+
+.font-script {
+  font-family: "Great Vibes", cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle paper grain overlay */
+.paper-grain {
+  background-image: radial-gradient(rgba(92, 26, 40, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Lace scalloped pattern for burgundy envelope */
+.lace-scallop {
+  background-image: radial-gradient(circle at 10px 0px, #FBF7F1 7px, transparent 7.5px);
+  background-size: 20px 10px;
+  background-repeat: repeat-x;
+}
+
+/* Slow vinyl rotation */
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-vinyl {
+  animation: vinyl-spin 7s linear infinite;
+}
+
+/* Envelope 3D perspective utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-vinyl {
+    animation: none;
+  }
+}
